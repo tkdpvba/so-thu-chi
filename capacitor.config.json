@@ -1,0 +1,13 @@
+{
+  "appId": "com.sothuchi.app",
+  "appName": "Sổ Thu Chi",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "FirebaseAuthentication": {
+      "skipNativeAuth": true,
+      "providers": ["google.com", "phone"]
+    },
+    "SplashScreen": { "launchShowDuration": 0 }
+  }
+}

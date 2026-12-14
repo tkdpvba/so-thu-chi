@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Sổ Thu Chi</string>
+    <string name="title_activity_main">Sổ Thu Chi</string>
+    <string name="package_name">com.sothuchi.app</string>
+    <string name="custom_url_scheme">com.sothuchi.app</string>
+</resources>

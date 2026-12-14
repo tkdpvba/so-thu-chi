@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>Sổ Thu Chi</title>
+</head>
+<body>
+  <div id="app">
+    <main id="main" data-scroll-key="main"></main>
+    <nav id="nav">
+      <button data-act="tab" data-v="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Tổng quan</span></button>
+      <button data-act="tab" data-v="ledger"><svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>Sổ giao dịch</span></button>
+      <button class="fab" data-act="add" aria-label="Thêm giao dịch"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button data-act="tab" data-v="report"><svg viewBox="0 0 24 24"><path d="M21.2 15.9A10 10 0 1 1 8 2.8"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg><span>Báo cáo</span></button>
+      <button data-act="tab" data-v="more"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg><span>Thêm</span></button>
+    </nav>
+    <div id="ov"></div>
+    <div id="toast"></div>
+    <div id="recaptcha"></div>
+  </div>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>
