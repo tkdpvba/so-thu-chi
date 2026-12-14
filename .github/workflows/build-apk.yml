@@ -5,6 +5,9 @@ on:
     branches: [main, master]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   apk:
     runs-on: ubuntu-latest
@@ -39,3 +42,11 @@ jobs:
         with:
           name: SoThuChi-apk
           path: android/app/build/outputs/apk/release/*.apk
+
+      - name: Đăng APK lên mục Releases (tải trực tiếp trên điện thoại)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk SoThuChi.apk
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest SoThuChi.apk --title "Sổ Thu Chi - bản mới nhất" --notes "Bản build tự động từ commit ${GITHUB_SHA::7}. Tải SoThuChi.apk rồi cài lên điện thoại." --latest
